@@ -1,14 +1,14 @@
-﻿=== System Health Report: 12/28/2026 10:50:09 ===
+﻿=== System Health Report: 12/28/2026 10:59:09 ===
 
 --- Top 5 Processes (RAM) ---
 
 Name                  Id  RAM_MB
 ----                  --  ------
-Memory Compression  3808 1257.42
-chrome             10620  505.26
-msedge             17124  257.57
-msedge             15704  243.65
-MsMpEng             6152  242.57
+Memory Compression  3808 1300.86
+chrome             10620  590.29
+explorer           10356  293.43
+MsMpEng             6152  277.03
+msedge              1292  259.54
 
 
 
