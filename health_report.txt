@@ -1,0 +1,35 @@
+﻿=== System Health Report: 12/28/2026 10:50:09 ===
+
+--- Top 5 Processes (RAM) ---
+
+Name                  Id  RAM_MB
+----                  --  ------
+Memory Compression  3808 1257.42
+chrome             10620  505.26
+msedge             17124  257.57
+msedge             15704  243.65
+MsMpEng             6152  242.57
+
+
+
+--- Critical Services (Spooler, wuauserv) ---
+
+Name      Status StartType
+----      ------ ---------
+Spooler  Running Automatic
+wuauserv Stopped    Manual
+
+
+
+--- Last 5 System Events ---
+
+TimeCreated             Id LevelDisplayName Message                                                                    
+-----------             -- ---------------- -------                                                                    
+12/28/2026 10:47:28 AM 117 Information      Delete URL group 0xFE00000820000002. Status 0x0. Process Id 0x3B70 Execu...
+12/28/2026 10:47:28 AM 114 Information      Removed URL (http://127.0.0.1:61628:127.0.0.1/) from URL group (0xFE0000...
+12/28/2026 10:47:27 AM 113 Information      Attempted to add URL (http://127.0.0.1:61628:127.0.0.1/) to URL group (0...
+12/28/2026 10:47:27 AM 111 Information      Create URL group 0xFE00000820000002. Status 0x0. Process Id 0x3B70 Execu...
+12/28/2026 10:45:18 AM 117 Information      Delete URL group 0xFE00000820000001. Status 0x0. Process Id 0x2B34 Execu...
+
+
+
